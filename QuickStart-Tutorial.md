@@ -18,4 +18,4 @@
 
     ![LogExpert view](http://img.prntscr.com/img?url=http://i.imgur.com/ej2HBeK.png)
 
-    See [Detailed info](Detailed info) page for detailed description of the output message format.
+    See [Documentation](Documentation) page for detailed description of the output message format.
