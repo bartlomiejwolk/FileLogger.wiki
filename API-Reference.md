@@ -19,9 +19,6 @@ API Reference
 - LogResult(**object** objectReference, **object** result, )   
     Display argument value prefixed with the string *[RESULT]* and display object GUID. Example: `LogResult(this, someVariable);`.
 
-- LogStackTrace()   
-    Display stack trace.
-
 - StartLogging()   
     Enable logger. Log methods will produce output only when logger is enabled.
 
