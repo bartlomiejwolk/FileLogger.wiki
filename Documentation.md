@@ -8,11 +8,18 @@ Vertical lines represent how much the method from which the message was logged, 
 
 ### Caller class name
 
-![Caller class name](http://img.prntscr.com/img?url=http://i.imgur.com/qg2q9sY.png)
+![Caller class name](http://img.prntscr.com/img?url=http://i.imgur.com/OqY2xU7.png)
 
 The `@` symbol symbolized *from*, ie. class and method from within which the log method was called.
 
-### GUID
+### Object GUID
 
-It's an unique object identifier. If you have two exact same objects in the scene and you log a message from them, each log message will have attached a GUID number of the object that logged the message.
+![Object GUID](http://img.prntscr.com/img?url=http://i.imgur.com/TMNs8Fb.png)
 
+It's an unique object identifier. If you have two exact same objects in the scene and you log a message from them, each log message will have attached a unique GUID number of the object that logged the message.
+
+### Parent class name
+
+![Parent class name](http://img.prntscr.com/img?url=http://i.imgur.com/lGrGTkN.png)
+
+The `<-` symbol represents a class that is one level belowe the *caller class* in the stack trace.
