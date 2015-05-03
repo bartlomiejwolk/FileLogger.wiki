@@ -1,5 +1,5 @@
 [QuickStart Tutorial](QuickStart Tutorial)   
-[Detailed Info](Detailed Info)   
+[Documentation](Documentation)    
 [API Reference](API Reference)
 
 
